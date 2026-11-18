@@ -86,6 +86,7 @@ I actively maintain several platforms and applications with a growing, dedicated
 | **Shobdo Jaal**                       | Beautifully designed Bengali word search puzzle game for Windows with a minimalist glass-morphic interface, customizable Bangla fonts, and relaxing offline gameplay.                                           | [![Get it from Microsoft](https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png)](https://apps.microsoft.com/detail/9p55x6t33k66?hl=en-US&gl=BD) |
 | **Wallboxd**                          | Turns your Letterboxd diary into a poster-wall wallpaper (and lock screen) for Windows, auto-refreshed on a schedule, composited entirely on-device with no server in between.                                 | [![Get it from Microsoft](https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png)](https://apps.microsoft.com/detail/9n8jqgg8r5mq?hl=en-US&gl=BD) |
 | **Filmie** | Lightweight Windows app for browsing movies and TV shows with TMDB data and keeping your Trakt history in sync: stats computed on your PC, Ctrl+K search, offline cache, and a player for servers you add yourself. Free and open source. | [Download for Windows](https://github.com/abusayed0206/filmie/releases/latest/download/Filmie-Setup-x64.exe) · [Website](https://filmie.sayed.app/) |
+| **VT Tray** | Tiny always-on Windows tray app that checks new programs against VirusTotal by hash: watches the folders you choose, offers an Explorer right-click check, and uploads a file only after you confirm it. About 0.4 MB of memory while idle, no telemetry. Free and open source. | [Download for Windows](https://github.com/abusayed0206/vtray/releases/latest/download/VTray-Setup-1.0.0.exe) · [Website](https://vtray.sayed.app/) |
 
 ### Web Applications & Extensions
 
@@ -150,7 +151,7 @@ Here is what some users have to say about the apps:
 
 ---
 
-_Last Updated: November 5, 2026_
+_Last Updated: November 18, 2026_
 
 আমার সোনার বাংলা, আমি তোমায় ভালোবাসি।
 
