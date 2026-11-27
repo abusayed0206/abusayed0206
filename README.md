@@ -7,11 +7,13 @@ Specializing in Structural Engineering and seismic-related research. Combining e
 _For detailed academic and professional information, visit [sayed.dev](https://sayed.dev/)._
 _Visit [sayed.app](https://sayed.app/) for the full catalog of my projects with detailed information, and [sayed.app/domains](https://sayed.app/domains) for the domains I run._
 
+_Visit [sayed.page](https://sayed.page/) for a quick introduction and my links._
+
 ---
 
 ## Jump to
 
-[Civil Engineering Background](#civil--structural-engineering-background) · [Portfolio & Stats](#project-portfolio--statistics) · [Windows Apps](#windows-applications) · [Web Apps & Extensions](#web-applications--extensions) · [Other Projects](#other-projects) · [Reviews](#user-reviews) · [Contact](#contact-information)
+[Civil Engineering Background](#civil--structural-engineering-background) · [Conferences](#conference-publications) · [Portfolio & Stats](#project-portfolio--statistics) · [Windows Apps](#windows-applications) · [Web Apps & Extensions](#web-applications--extensions) · [Other Projects](#other-projects) · [Reviews](#user-reviews) · [Contact](#contact-information)
 
 ---
 
@@ -35,12 +37,22 @@ Seismic Analysis & Design · Finite Element & Computational Mechanics · Machine
 
 ### Notable Academic Work
 
+<details>
+<summary><b>Show 6 academic projects, theses &amp; publications</b></summary>
+
 - **Vertical Extension of a Civil Engineering Building** _(B.Sc. Thesis)_: Structural design of a 7-story composite steel extension over an existing 3-story RCC building without disturbing the original structure, designed per BNBC 2020 (LRFD) and analyzed in ETABS 2018, with connections verified in IDEA StatiCa. [Read More](https://sayed.blog/vertical-extension-of-civil-engineering-building) · [Report](https://public.sayed.page/webdav/articles/final_project_report.pdf)
 - **Structural Design & Analysis of a G+4 Residential Building, PinkCity, Raozan**: Complete structural design and analysis following BNBC 2020 codes. [Read More](https://sayed.blog/structural-design-and-analysis-of-a-residential-building-at-pinkcity-raozan-chittagong-bangladesh) · [Report](https://public.sayed.page/webdav/articles/A2_G2.pdf)
 - **Engineering Classification of Soil, Sughandha R/A, Chittagong**: Geotechnical investigation and soil classification per ASTM D2487-11, involving fieldwork, lab testing, and data analysis. [Read More](https://sayed.blog/engineering-classification-of-soil-goribullah-shah-housing-society) · [Report](https://public.sayed.page/webdav/articles/CE-332%20Project.pdf)
 - **Water Quality Test, Karnafuli River near Shah Amanat Bridge**: Surface water quality assessment on eleven physicochemical parameters against ECR 1997 and WHO guidelines. [Read More](https://sayed.blog/water-quality-test-of-a-specified-location-in-chittagong-karnafuli-river-near-shah-amanat-bridge) · [Report](https://public.sayed.page/webdav/articles/Water_Quality_Test_Report.pdf)
 - **Assessment of Hydrologic Alteration for the Ganges River in Bangladesh**: Co-authored book chapter in *Sustainable Water Management and Environmental Resilience*, Springer Water Series (2025). [DOI: 10.1007/978-3-031-93350-9_1](https://doi.org/10.1007/978-3-031-93350-9_1)
 - **Risk Assessment of Rooppur Nuclear Power Plant & Future of the Padma River**: Poster, Research Fair, CUET 2023. [View Poster](https://public.sayed.page/webdav/posters/Poster%20ID_022.pdf) · [Read More](https://sayed.blog/comprehensive-risk-assessment-of-rooppur-nuclear-power-plant-water-security-and-environmental-impact-analysis-on-the-padma-river)
+
+</details>
+
+### Conference Publications
+
+- **Seismic Performance Evaluation of a Legacy Reinforced Concrete Academic Building Using the BSPP Second-Level Screening Procedure** — *International Conference on Civil Engineering (ICCE 2026)*, Paper 290. Md Abu Sayed, Md. Masud Azad.
+- **Water Security and Environmental Risk Assessment of the Rooppur Nuclear Power Plant on the Padma River, Bangladesh** — *International Conference on Advances in Civil Engineering (ICACE 2026)*, Paper 176. Md Abu Sayed.
 
 ### Experience
 
@@ -73,6 +85,9 @@ I actively maintain several platforms and applications with a growing, dedicated
 
 ### Windows Applications
 
+<details>
+<summary><b>Browse all 12 Windows applications</b> · 6,000+ Microsoft Store users</summary>
+
 | Name                                  | Description                                                                                                                                                                                                     | Link                                                                                                                                                                            |
 | ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Kriti: Bangla Font Manager**        | Simple font manager for Windows that helps you discover and install open-license Bangla fonts with a single click without requiring administrator privileges.                                                   | [![Get it from Microsoft](https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png)](https://apps.microsoft.com/detail/9mwd4rvnvxtr?hl=en-US&gl=BD) |
@@ -88,7 +103,12 @@ I actively maintain several platforms and applications with a growing, dedicated
 | **Filmie** | Lightweight Windows app for browsing movies and TV shows with TMDB data and keeping your Trakt history in sync: stats computed on your PC, Ctrl+K search, offline cache, and a player for servers you add yourself. Free and open source. | [Download for Windows](https://github.com/abusayed0206/filmie/releases/latest/download/Filmie-Setup-x64.exe) · [Website](https://filmie.sayed.app/) |
 | **VT Tray** | Tiny always-on Windows tray app that checks new programs against VirusTotal by hash: watches the folders you choose, offers an Explorer right-click check, and uploads a file only after you confirm it. About 0.4 MB of memory while idle, no telemetry. Free and open source. | [Download for Windows](https://github.com/abusayed0206/vtray/releases/latest/download/VTray-Setup-1.0.0.exe) · [Website](https://vtray.sayed.app/) |
 
+</details>
+
 ### Web Applications & Extensions
+
+<details>
+<summary><b>Browse all 16 web applications and extensions</b></summary>
 
 | Name                                           | Description                                                                                                                                                                                                   | Link                                                                                    |
 | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
@@ -109,13 +129,21 @@ I actively maintain several platforms and applications with a growing, dedicated
 | **Bangla Library Web App**                     | Web application for browsing, searching, and reading 618+ public-domain Bengali books across 253 authors and 552 categories from Wikisource.                                                                  | [Visit Web App](https://bangla-library.sayed.app/)                                      |
 | **Quran REST API**                             | Lightning-fast, highly available RESTful API delivering Quranic resources including Ayah-by-Ayah JSON data, high-quality audio MP3s, and text images across Bengali, English, and Arabic via Cloudflare Edge. | [Visit Web App](https://quran.sayed.app/docs/)                                          |
 
+</details>
+
 ### Other Projects
+
+<details>
+<summary><b>Browse all 4 side projects</b></summary>
 
 | Name                         | Description                                                                                                                                | Link                                                          |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------- |
 | **Digitalized Bangla Films** | A data project to add and update old Bangla films on IMDb and TMDB, preserving Bengali cinema history digitally.                           | [View Repository](https://github.com/abusayed0206/banglafilm) |
 | **Bangla Rust Crate**        | A Rust crate for Bangla date formatting, calendar calculations, number conversion, currency formatting, and Bangladeshi address utilities. | [View Crate](https://crates.io/crates/bangla)                 |
 | **Codes & Regulations MCP**  | Model Context Protocol (MCP) server providing AI agents with search and retrieval tools for Bangladesh building codes and regulations.     | [View MCP Server](https://docs.sayed.app/mcp)                 |
+| **Eurocodes (DIN EN)**       | Private corpus of all German DIN EN Eurocodes (EN 1990–1999) from DIN Media, published as a clause-level documentation site with an AI retrieval and API layer. | [Visit Docs](https://ec.sayed.app/)                            |
+
+</details>
 
 ## User Reviews
 
@@ -151,7 +179,7 @@ Here is what some users have to say about the apps:
 
 ---
 
-_Last Updated: November 18, 2026_
+_Last Updated: November 28, 2026_
 
 আমার সোনার বাংলা, আমি তোমায় ভালোবাসি।
 
