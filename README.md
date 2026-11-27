@@ -6,17 +6,26 @@
 
 M.Sc. Civil Engineering @ TU Darmstadt · B.Sc. Civil Engineering @ CUET
 
-[Website](https://sayed.dev/) · [Projects](https://sayed.app/) · [Domains](https://sayed.app/domains) · [Intro](https://sayed.page/) · [Research](#research--publications) · [Email](mailto:hello@sayed.page)
+[Website](https://sayed.dev/) · [Projects](https://sayed.app/) · [Blog](https://sayed.blog/) · [Intro](https://sayed.page/) · [Email](mailto:hello@sayed.page)
 
 </div>
 
-I study how existing structures behave under earthquakes, and I build software that makes engineering work faster — from a clause-level Eurocode platform to Windows and web apps used by thousands.
+I study how existing structures behave under earthquakes, and I build software that makes engineering work faster, from a clause-level Eurocode platform to Windows and web apps used by thousands.
 
-| **6,000+** | **28+** | **3.45M** | **3** |
-|:---:|:---:|:---:|:---:|
-| Microsoft Store users | apps, extensions & plugins | requests in 30 days | publications |
+<div align="center">
+
+<table align="center">
+  <tr>
+    <td align="center"><strong>6,000+</strong><br><sub>Microsoft Store users</sub></td>
+    <td align="center"><strong>28+</strong><br><sub>apps, extensions &amp; plugins</sub></td>
+    <td align="center"><strong>3.45M</strong><br><sub>requests in 30 days</sub></td>
+    <td align="center"><strong>3</strong><br><sub>publications</sub></td>
+  </tr>
+</table>
 
 <sub>Cloudflare, last 30 days: 109.02 GB · 390.3k visits · 423.24k page views. Only 10–20% of requests are human; the rest are bots and crawlers.</sub>
+
+</div>
 
 ---
 
@@ -34,12 +43,12 @@ Structural engineering with a focus on earthquake engineering, finite element me
 
 **Conference papers**
 
-- **Seismic Performance Evaluation of a Legacy Reinforced Concrete Academic Building Using the BSPP Second-Level Screening Procedure** — *ICCE 2026*, Paper 290 · Md Abu Sayed, Md. Masud Azad
-- **Water Security and Environmental Risk Assessment of the Rooppur Nuclear Power Plant on the Padma River, Bangladesh** — *ICACE 2026*, Paper 176 · Md Abu Sayed
+- **Seismic Performance Evaluation of a Legacy Reinforced Concrete Academic Building Using the BSPP Second-Level Screening Procedure**. *ICCE 2026*, Paper 290 · Md Abu Sayed, Md. Masud Azad
+- **Water Security and Environmental Risk Assessment of the Rooppur Nuclear Power Plant on the Padma River, Bangladesh**. *ICACE 2026*, Paper 176 · Md Abu Sayed
 
 **Book chapter**
 
-- **Assessment of Hydrologic Alteration for the Ganges River in Bangladesh** — *Sustainable Water Management and Environmental Resilience*, Springer Water Series, 2025 · [DOI](https://doi.org/10.1007/978-3-031-93350-9_1)
+- **Assessment of Hydrologic Alteration for the Ganges River in Bangladesh**. *Sustainable Water Management and Environmental Resilience*, Springer Water Series, 2025 · [DOI](https://doi.org/10.1007/978-3-031-93350-9_1)
 
 ### Academic projects
 
@@ -86,14 +95,18 @@ Structural engineering with a focus on earthquake engineering, finite element me
 
 ## Selected work
 
-A few projects that show the range — research infrastructure, public tools, and shipped desktop software.
+A few projects that show the range: research infrastructure, public tools, and shipped desktop software.
 
 | Project | What it does | Link |
 | --- | --- | --- |
-| **Kriti** | Bangladesh's largest free Bangla font catalog and CDN — 315+ fonts, REST API, and one-click installers. | [kriti.app](https://kriti.app/) |
-| **Eurocodes (DIN EN)** | Private, clause-level corpus of all ten DIN EN Eurocodes with an AI retrieval and API layer. | [ec.sayed.app](https://ec.sayed.app/) |
-| **Filmie** | Open-source Windows app for TMDB discovery and Trakt history, with on-device stats and a local player. | [filmie.sayed.app](https://filmie.sayed.app/) |
+| **Kriti** | Bangladesh's largest free Bangla font catalog and CDN: 315+ fonts, REST API, and one-click installers. | [kriti.app](https://kriti.app/) |
+| **Filmie** | Open-source Windows app for TMDB discovery and Trakt history, with on-device stats, Ctrl+K search, offline cache, and a local player. | [filmie.sayed.app](https://filmie.sayed.app/) |
+| **BanglaSaver** | Free, under-3 MB Bangla screensaver manager for Windows with one-click setup, preview, and clean removal. | [Microsoft Store](https://apps.microsoft.com/detail/9p9fb1wn7pcv?hl=en-US&gl=BD) |
+| **Eurocodes (DIN EN)** | Private, clause-level corpus of all ten DIN EN Eurocodes with an AI retrieval and API layer. | Private |
+| **BD Docs** | Searchable library of Bangladesh building codes and regulations, plus an MCP server for AI agents. | [docs.sayed.app](https://docs.sayed.app/) |
 | **tracker.bd** | Parcel, price, phone, domain, and flight tracking for Bangladesh in one place. | [tracker.bd](https://tracker.bd/) |
+| **VT Tray** | Always-on VirusTotal hash checks from the Windows tray, with Explorer integration and no telemetry. | [vtray.sayed.app](https://vtray.sayed.app/) |
+| **Quran REST API** | Edge API for Quran text, ayah-by-ayah audio, and text images in Bengali, English, and Arabic. | [quran.sayed.app/docs](https://quran.sayed.app/docs/) |
 
 ---
 
@@ -106,16 +119,16 @@ A few projects that show the range — research infrastructure, public tools, an
 
 | Name                                  | Description                                                                                                                                                                                                     | Link                                                                                                                                                                            |
 | ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Kriti: Bangla Font Manager**        | Simple font manager for Windows that helps you discover and install open-license Bangla fonts with a single click without requiring administrator privileges.                                                   | [Microsoft Store](https://apps.microsoft.com/detail/9mwd4rvnvxtr?hl=en-US&gl=BD) |
-| **Laws of Bangladesh**                | Browse all Bangladeshi laws organized by volume, year, or chronological list. Covers legislation from 1799 to present with a user-friendly interface.                                                           | [Microsoft Store](https://apps.microsoft.com/detail/9pn0c9gtffck?hl=en-US&gl=BD) |
-| **Bangla Quran Windows App**          | Listen to the complete Holy Quran with all 114 Surahs in Arabic, Bengali, and English. High performance Windows app built with Rust and Tauri, auto-play, dark/light themes, and offline listening with no ads. | [Microsoft Store](https://apps.microsoft.com/detail/9n3gsz7v18zp?hl=en-US&gl=BD) |
-| **BanglaSaver**                       | Free screensaver manager for Windows 10 and 11. One-click Bangla screensaver setup, preview before applying, clean removal, under 3 MB, no admin rights needed.                                                | [Microsoft Store](https://apps.microsoft.com/detail/9p9fb1wn7pcv?hl=en-US&gl=BD) |
-| **Bangla Library**                    | Fast, beautifully designed desktop application for Windows providing direct offline access to public-domain Bengali books from Wikisource with a customizable EPUB reader.                                      | [Microsoft Store](https://apps.microsoft.com/detail/9nj4lpwfw5rr?hl=en-US&gl=BD) |
-| **Bangla Dictionary : Multi Lexicon** | Offline companion for Bengali and English translations featuring clean modern interface, rapid search across multiple lexicons, phonetic typing engine, and zero internet reliance.                             | [Microsoft Store](https://apps.microsoft.com/detail/9nhd77r7f8g5?hl=en-US&gl=BD) |
-| **Bangla Calendar**                   | Lightweight desktop widget for Windows that displays the current Bangla date alongside Hijri dates, sunrise and sunset times, and Bangladeshi festival information.                                             | [Microsoft Store](https://apps.microsoft.com/detail/9pcmxnfhvb6f?hl=en-US&gl=BD) |
-| **Hadith Bangla**                     | Offline-first Bangla hadith reader app for Windows. Browse and search authentic hadith collections with Arabic text, Bangla translations, explanations, and bookmarking.                                        | [Microsoft Store](https://apps.microsoft.com/detail/9p7l7bvszjq3?hl=en-US&gl=BD) |
-| **Shobdo Jaal**                       | Beautifully designed Bengali word search puzzle game for Windows with a minimalist glass-morphic interface, customizable Bangla fonts, and relaxing offline gameplay.                                           | [Microsoft Store](https://apps.microsoft.com/detail/9p55x6t33k66?hl=en-US&gl=BD) |
-| **Wallboxd**                          | Turns your Letterboxd diary into a poster-wall wallpaper (and lock screen) for Windows, auto-refreshed on a schedule, composited entirely on-device with no server in between.                                 | [Microsoft Store](https://apps.microsoft.com/detail/9n8jqgg8r5mq?hl=en-US&gl=BD) |
+| **Kriti: Bangla Font Manager**        | Simple font manager for Windows that helps you discover and install open-license Bangla fonts with a single click without requiring administrator privileges.                                                   | <a href="https://apps.microsoft.com/detail/9mwd4rvnvxtr?hl=en-US&gl=BD"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="28"></a> |
+| **Laws of Bangladesh**                | Browse all Bangladeshi laws organized by volume, year, or chronological list. Covers legislation from 1799 to present with a user-friendly interface.                                                           | <a href="https://apps.microsoft.com/detail/9pn0c9gtffck?hl=en-US&gl=BD"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="28"></a> |
+| **Bangla Quran Windows App**          | Listen to the complete Holy Quran with all 114 Surahs in Arabic, Bengali, and English. High performance Windows app built with Rust and Tauri, auto-play, dark/light themes, and offline listening with no ads. | <a href="https://apps.microsoft.com/detail/9n3gsz7v18zp?hl=en-US&gl=BD"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="28"></a> |
+| **BanglaSaver**                       | Free screensaver manager for Windows 10 and 11. One-click Bangla screensaver setup, preview before applying, clean removal, under 3 MB, no admin rights needed.                                                | <a href="https://apps.microsoft.com/detail/9p9fb1wn7pcv?hl=en-US&gl=BD"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="28"></a> |
+| **Bangla Library**                    | Fast, beautifully designed desktop application for Windows providing direct offline access to public-domain Bengali books from Wikisource with a customizable EPUB reader.                                      | <a href="https://apps.microsoft.com/detail/9nj4lpwfw5rr?hl=en-US&gl=BD"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="28"></a> |
+| **Bangla Dictionary : Multi Lexicon** | Offline companion for Bengali and English translations featuring clean modern interface, rapid search across multiple lexicons, phonetic typing engine, and zero internet reliance.                             | <a href="https://apps.microsoft.com/detail/9nhd77r7f8g5?hl=en-US&gl=BD"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="28"></a> |
+| **Bangla Calendar**                   | Lightweight desktop widget for Windows that displays the current Bangla date alongside Hijri dates, sunrise and sunset times, and Bangladeshi festival information.                                             | <a href="https://apps.microsoft.com/detail/9pcmxnfhvb6f?hl=en-US&gl=BD"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="28"></a> |
+| **Hadith Bangla**                     | Offline-first Bangla hadith reader app for Windows. Browse and search authentic hadith collections with Arabic text, Bangla translations, explanations, and bookmarking.                                        | <a href="https://apps.microsoft.com/detail/9p7l7bvszjq3?hl=en-US&gl=BD"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="28"></a> |
+| **Shobdo Jaal**                       | Beautifully designed Bengali word search puzzle game for Windows with a minimalist glass-morphic interface, customizable Bangla fonts, and relaxing offline gameplay.                                           | <a href="https://apps.microsoft.com/detail/9p55x6t33k66?hl=en-US&gl=BD"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="28"></a> |
+| **Wallboxd**                          | Turns your Letterboxd diary into a poster-wall wallpaper (and lock screen) for Windows, auto-refreshed on a schedule, composited entirely on-device with no server in between.                                 | <a href="https://apps.microsoft.com/detail/9n8jqgg8r5mq?hl=en-US&gl=BD"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="28"></a> |
 | **Filmie** | Lightweight Windows app for browsing movies and TV shows with TMDB data and keeping your Trakt history in sync: stats computed on your PC, Ctrl+K search, offline cache, and a player for servers you add yourself. Free and open source. | [Download](https://github.com/abusayed0206/filmie/releases/latest/download/Filmie-Setup-x64.exe) · [Website](https://filmie.sayed.app/) |
 | **VT Tray** | Tiny always-on Windows tray app that checks new programs against VirusTotal by hash: watches the folders you choose, offers an Explorer right-click check, and uploads a file only after you confirm it. About 0.4 MB of memory while idle, no telemetry. Free and open source. | [Download](https://github.com/abusayed0206/vtray/releases/latest/download/VTray-Setup-1.0.0.exe) · [Website](https://vtray.sayed.app/) |
 
@@ -157,7 +170,7 @@ A few projects that show the range — research infrastructure, public tools, an
 | **Digitalized Bangla Films** | A data project to add and update old Bangla films on IMDb and TMDB, preserving Bengali cinema history digitally.                           | [View Repository](https://github.com/abusayed0206/banglafilm) |
 | **Bangla Rust Crate**        | A Rust crate for Bangla date formatting, calendar calculations, number conversion, currency formatting, and Bangladeshi address utilities. | [View Crate](https://crates.io/crates/bangla)                 |
 | **Codes & Regulations MCP**  | Model Context Protocol (MCP) server providing AI agents with search and retrieval tools for Bangladesh building codes and regulations.     | [View MCP Server](https://docs.sayed.app/mcp)                 |
-| **Eurocodes (DIN EN)**       | Private corpus of all German DIN EN Eurocodes (EN 1990–1999) from DIN Media, published as a clause-level documentation site with an AI retrieval and API layer. | [Visit Docs](https://ec.sayed.app/)                            |
+| **Eurocodes (DIN EN)**       | Private corpus of all German DIN EN Eurocodes (EN 1990–1999) from DIN Media, published as a clause-level documentation site with an AI retrieval and API layer. | Private                                                       |
 
 </details>
 
@@ -181,9 +194,9 @@ A few notes from people using the apps.
 
 ## Contact
 
-**Research & general** — [hello@sayed.page](mailto:hello@sayed.page) · [Signal](https://signal.me/#eu/l8zEvpJBE89LhwXbnTIFvQFYqGzLTXmM9IlpwigVuEEFcJgseZRG_pRjejmPC-W6) · [WhatsApp](https://wa.me/abusayed0206)
+**Research & general:** [hello@sayed.page](mailto:hello@sayed.page) · [Signal](https://signal.me/#eu/l8zEvpJBE89LhwXbnTIFvQFYqGzLTXmM9IlpwigVuEEFcJgseZRG_pRjejmPC-W6) · [WhatsApp](https://wa.me/abusayed0206)
 
-**App & product support** — [hello@sayed.app](mailto:hello@sayed.app)
+**App & product support:** [hello@sayed.app](mailto:hello@sayed.app)
 
 [LinkedIn](https://link.sayed.app/linkedin) · [ORCID](https://orcid.org/0009-0007-8994-5252) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=Wg6EztsAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Md-Abu-Sayed-11/research) · [Kaggle](https://www.kaggle.com/abusayed0206)
 
