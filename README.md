@@ -10,20 +10,20 @@ M.Sc. Civil Engineering @ TU Darmstadt · B.Sc. Civil Engineering @ CUET
 
 </div>
 
-I study how existing structures behave under earthquakes, and I build software that makes engineering work faster, from a clause-level Eurocode platform to Windows and web apps used by thousands.
+I study how existing structures behave under earthquakes, and I build software that makes engineering work faster, from a clause-level Eurocode platform to Windows and web apps downloaded thousands of times.
 
 <div align="center">
 
 <table align="center">
   <tr>
-    <td align="center"><strong>6,000+</strong><br><sub>Microsoft Store users</sub></td>
+    <td align="center"><strong>6,900+</strong><br><sub>Microsoft Store acquisitions (lifetime)</sub></td>
     <td align="center"><strong>28+</strong><br><sub>apps, extensions &amp; plugins</sub></td>
-    <td align="center"><strong>3.45M</strong><br><sub>requests in 30 days</sub></td>
+    <td align="center"><strong>8.02M</strong><br><sub>requests in 30 days</sub></td>
     <td align="center"><strong>3</strong><br><sub>publications</sub></td>
   </tr>
 </table>
 
-<sub>Cloudflare, last 30 days: 109.02 GB · 390.3k visits · 423.24k page views. Only 10–20% of requests are human; the rest are bots and crawlers.</sub>
+<sub>Cloudflare account, 30 days to 2026-11-27: 168.04 GB · 1.28M visits · 1.15M page views, including all zones and Pages/API projects. Only 10–20% of requests are human; the rest are bots and crawlers.</sub>
 
 </div>
 
@@ -183,7 +183,7 @@ A few projects that show the range: research infrastructure, public tools, and s
 ### Windows applications
 
 <details>
-<summary align="center"><b>Show all 12 apps</b><br><sub>6,000+ Microsoft Store users</sub></summary>
+<summary align="center"><b>Show all 12 apps</b><br><sub>6,900+ lifetime Microsoft Store acquisitions</sub></summary>
 
 <table align="center">
 <thead>
