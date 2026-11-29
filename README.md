@@ -309,9 +309,9 @@ A few projects that show the range: research infrastructure, public tools, and s
 <td align="center"><a href="https://quran.sayed.app">Visit Web App</a></td>
 </tr>
 <tr>
-<td><strong>Letterboxd Film Poster</strong></td>
-<td>Auto-generated poster wallpaper of your last 50 Letterboxd films, updated daily.</td>
-<td align="center"><a href="https://letterboxd.sayed.app/">Visit Web App</a></td>
+<td><strong>PosterBoi</strong></td>
+<td>Turn your Letterboxd diary into a downloadable poster wall.</td>
+<td align="center"><a href="https://lb.sayed.app/">Visit Web App</a></td>
 </tr>
 <tr>
 <td><strong>RDAP Lookup</strong></td>
@@ -427,7 +427,7 @@ A few notes from people using the apps.
 
 ---
 
-_Last Updated: November 28, 2026_
+_Last Updated: November 29, 2026_
 
 আমার সোনার বাংলা, আমি তোমায় ভালোবাসি।
 
