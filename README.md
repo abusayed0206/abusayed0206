@@ -49,7 +49,7 @@ Structural engineering with a focus on earthquake engineering, finite element me
 
 **Conference papers**
 
-- **Seismic Performance Evaluation of a Legacy Reinforced Concrete Academic Building Using the BSPP Second-Level Screening Procedure**. *ICCE 2026*, Paper 290 · Md Abu Sayed, Md. Masud Azad
+- **Seismic Performance Evaluation of a Legacy Reinforced Concrete Academic Building Using the BSPP Second-Level Screening Procedure**. *ICCE 2026*, Paper 290 · Md Abu Sayed, Md. Masud Azad · Presented at BUET, Dhaka, December 2026
 - **Water Security and Environmental Risk Assessment of the Rooppur Nuclear Power Plant on the Padma River, Bangladesh**. *ICACE 2026*, Paper 176 · Md Abu Sayed
 
 **Book chapter**
@@ -138,8 +138,8 @@ A few projects that show the range: research infrastructure, public tools, and s
 </tr>
 <tr>
 <td><strong>Filmie</strong></td>
-<td>Open-source Windows app for TMDB discovery and Trakt history, with on-device stats, Ctrl+K search, offline cache, and a local player.</td>
-<td align="center"><a href="https://filmie.sayed.app/">filmie.sayed.app</a></td>
+<td>Open-source app for Windows and Android for TMDB discovery and Trakt history, with on-device stats, Ctrl+K search, offline cache, and a local player.</td>
+<td align="center"><a href="https://filmie.sayed.app/">filmie.sayed.app</a> · <a href="https://apps.microsoft.com/detail/9NTFN324HFS0">Microsoft Store</a></td>
 </tr>
 <tr>
 <td><strong>BanglaSaver</strong></td>
@@ -246,8 +246,8 @@ A few projects that show the range: research infrastructure, public tools, and s
 </tr>
 <tr>
 <td><strong>Filmie</strong></td>
-<td>Open-source Windows client for TMDB discovery and Trakt history, with a local player.</td>
-<td align="center"><a href="https://github.com/abusayed0206/filmie/releases/latest/download/Filmie-Setup-x64.exe">Download</a> · <a href="https://filmie.sayed.app/">Website</a></td>
+<td>Open-source Windows and Android client for TMDB discovery and Trakt history, with a local player.</td>
+<td align="center"><a href="https://apps.microsoft.com/detail/9NTFN324HFS0"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a><br><a href="https://github.com/abusayed0206/filmie/releases/latest/download/Filmie-Setup-x64.exe">Windows installer</a> · <a href="https://github.com/abusayed0206/filmie/releases/latest/download/Filmie-Android-arm64.apk">Android APK</a> · <a href="https://filmie.sayed.app/">Website</a></td>
 </tr>
 <tr>
 <td><strong>VT Tray</strong></td>
