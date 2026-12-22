@@ -205,9 +205,9 @@ A few projects that show the range: research infrastructure, public tools, and s
 <td align="center"><a href="https://apps.microsoft.com/detail/9pn0c9gtffck?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a></td>
 </tr>
 <tr>
-<td><strong>Bangla Quran Windows App</strong></td>
-<td>Offline Quran audio in Arabic, Bengali, and English, with auto-play and themes.</td>
-<td align="center"><a href="https://apps.microsoft.com/detail/9n3gsz7v18zp?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a></td>
+<td><strong>Bangla Quran Audio App</strong></td>
+<td>Offline Quran audio for Windows and Android in Arabic, Bengali, and English, with auto-play and themes.</td>
+<td align="center"><a href="https://apps.microsoft.com/detail/9n3gsz7v18zp?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a><br><a href="https://play.google.com/store/apps/details?id=dev.abusayed.quran">Google Play</a></td>
 </tr>
 <tr>
 <td><strong>BanglaSaver</strong></td>
