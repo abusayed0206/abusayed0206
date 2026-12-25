@@ -138,7 +138,7 @@ A few projects that show the range: research infrastructure, public tools, and s
 </tr>
 <tr>
 <td><strong>Filmie</strong></td>
-<td>Open-source app for Windows and Android for TMDB discovery and Trakt history, with on-device stats, Ctrl+K search, offline cache, and a local player.</td>
+<td>Open-source app for Windows, Android, Linux, and macOS for TMDB discovery and Trakt history, with on-device stats, Ctrl+K search, offline cache, and a local player.</td>
 <td align="center"><a href="https://filmie.sayed.app/">filmie.sayed.app</a> · <a href="https://apps.microsoft.com/detail/9NTFN324HFS0">Microsoft Store</a></td>
 </tr>
 <tr>
@@ -201,8 +201,8 @@ A few projects that show the range: research infrastructure, public tools, and s
 </tr>
 <tr>
 <td><strong>Laws of Bangladesh</strong></td>
-<td>Browse Bangladeshi laws by volume, year, or chronology, from 1799 to today.</td>
-<td align="center"><a href="https://apps.microsoft.com/detail/9pn0c9gtffck?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a></td>
+<td>Search and read 1,600+ laws of Bangladesh in Bangla and English, offline, on Windows, Android, Linux, and macOS.</td>
+<td align="center"><a href="https://apps.microsoft.com/detail/9pn0c9gtffck?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a><br><a href="https://github.com/lawsofbangladesh/apps/releases/latest">Android, Linux &amp; macOS</a> · <a href="https://laws.sayed.app/">Website</a></td>
 </tr>
 <tr>
 <td><strong>Bangla Quran Audio App</strong></td>
@@ -246,8 +246,8 @@ A few projects that show the range: research infrastructure, public tools, and s
 </tr>
 <tr>
 <td><strong>Filmie</strong></td>
-<td>Open-source Windows and Android client for TMDB discovery and Trakt history, with a local player.</td>
-<td align="center"><a href="https://apps.microsoft.com/detail/9NTFN324HFS0"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a><br><a href="https://github.com/abusayed0206/filmie/releases/latest/download/Filmie-Setup-x64.exe">Windows installer</a> · <a href="https://github.com/abusayed0206/filmie/releases/latest/download/Filmie-Android-arm64.apk">Android APK</a> · <a href="https://filmie.sayed.app/">Website</a></td>
+<td>Open-source client for Windows, Android, Linux, and macOS for TMDB discovery and Trakt history, with a local player.</td>
+<td align="center"><a href="https://apps.microsoft.com/detail/9NTFN324HFS0"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a><br><a href="https://github.com/abusayed0206/filmie/releases/latest/download/Filmie-Setup-x64.exe">Windows installer</a> · <a href="https://github.com/abusayed0206/filmie/releases/latest/download/Filmie-Android-arm64.apk">Android APK</a> · <a href="https://github.com/abusayed0206/filmie/releases">Linux &amp; macOS</a> · <a href="https://filmie.sayed.app/">Website</a></td>
 </tr>
 <tr>
 <td><strong>VT Tray</strong></td>
@@ -361,7 +361,7 @@ A few projects that show the range: research infrastructure, public tools, and s
 ### Other projects
 
 <details>
-<summary align="center"><b>Show all 4 projects</b><br><sub>Data, Rust, and MCP</sub></summary>
+<summary align="center"><b>Show all 7 projects</b><br><sub>Data, Rust, MCP, and Android</sub></summary>
 
 <table align="center">
 <thead>
@@ -391,6 +391,21 @@ A few projects that show the range: research infrastructure, public tools, and s
 <td><strong>Eurocodes (DIN EN)</strong></td>
 <td>Private DIN EN Eurocode corpus with clause-level docs and AI retrieval.</td>
 <td align="center">Private</td>
+</tr>
+<tr>
+<td><strong>Super Calculator Lite</strong></td>
+<td>Rust emulator for 338 Casio, HP, TI, and Sinclair calculators, on the desktop and in the browser. Contains no ROMs.</td>
+<td align="center"><a href="https://github.com/abusayed0206/super-calculator-lite">View Repository</a> · <a href="https://super-calculator.sayed.app">Website</a></td>
+</tr>
+<tr>
+<td><strong>Inhale</strong></td>
+<td>Box breathing in one tiny screen: a 7 KB Android app with no permissions.</td>
+<td align="center"><a href="https://github.com/abusayed0206/inhale">View Repository</a></td>
+</tr>
+<tr>
+<td><strong>BytePeek</strong></td>
+<td>Live network speed beside the Android status-bar clock, drawn in the clock's own font.</td>
+<td align="center"><a href="https://github.com/abusayed0206/BytePeek">View Repository</a></td>
 </tr>
 </tbody>
 </table>
@@ -427,7 +442,7 @@ A few notes from people using the apps.
 
 ---
 
-_Last Updated: November 29, 2026_
+_Last Updated: December 25, 2026_
 
 আমার সোনার বাংলা, আমি তোমায় ভালোবাসি।
 
