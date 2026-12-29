@@ -216,8 +216,8 @@ A few projects that show the range: research infrastructure, public tools, and s
 </tr>
 <tr>
 <td><strong>Bangla Library</strong></td>
-<td>Offline reader for public-domain Bengali books from Wikisource, with EPUB support.</td>
-<td align="center"><a href="https://apps.microsoft.com/detail/9nj4lpwfw5rr?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a><br><a href="https://github.com/abusayed0206/bangla-library">Source</a> · <a href="https://bangla-library.sayed.app/">Website</a></td>
+<td>Offline reader for 650+ public-domain Bengali books from Wikisource, on Windows, Android, macOS, and Linux.</td>
+<td align="center"><a href="https://apps.microsoft.com/detail/9nj4lpwfw5rr?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a><br><a href="https://github.com/abusayed0206/bangla-library/releases/latest">Android, Linux &amp; macOS</a> · <a href="https://bangla-library.sayed.app/">Website</a></td>
 </tr>
 <tr>
 <td><strong>Bangla Dictionary : Multi Lexicon</strong></td>
