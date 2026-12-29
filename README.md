@@ -217,7 +217,7 @@ A few projects that show the range: research infrastructure, public tools, and s
 <tr>
 <td><strong>Bangla Library</strong></td>
 <td>Offline reader for public-domain Bengali books from Wikisource, with EPUB support.</td>
-<td align="center"><a href="https://apps.microsoft.com/detail/9nj4lpwfw5rr?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a></td>
+<td align="center"><a href="https://apps.microsoft.com/detail/9nj4lpwfw5rr?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a><br><a href="https://github.com/abusayed0206/bangla-library">Source</a> · <a href="https://bangla-library.sayed.app/">Website</a></td>
 </tr>
 <tr>
 <td><strong>Bangla Dictionary : Multi Lexicon</strong></td>
@@ -345,7 +345,7 @@ A few projects that show the range: research infrastructure, public tools, and s
 </tr>
 <tr>
 <td><strong>Bangla Library Web App</strong></td>
-<td>Read 618+ public-domain Bengali books by 253 authors from Wikisource.</td>
+<td>Read 650+ public-domain Bengali books by 270+ authors from Wikisource.</td>
 <td align="center"><a href="https://bangla-library.sayed.app/">Visit Web App</a></td>
 </tr>
 <tr>
