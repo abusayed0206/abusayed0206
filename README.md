@@ -6,7 +6,7 @@
 
 M.Sc. Civil Engineering @ TU Darmstadt · B.Sc. Civil Engineering @ CUET
 
-[Website](https://sayed.dev/) · [Projects](https://sayed.app/) · [Blog](https://sayed.blog/) · [Intro](https://sayed.page/) · [Email](mailto:hello@sayed.page)
+[Website](https://sayed.dev/) · [Projects](https://sayed.app/) · [Blog](https://sayed.blog/) · [Email](mailto:hello@sayed.page)
 
 </div>
 
