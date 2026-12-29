@@ -16,14 +16,14 @@ I study how existing structures behave under earthquakes, and I build software t
 
 <table align="center">
   <tr>
-    <td align="center"><strong>6,900+</strong><br><sub>Microsoft Store acquisitions (lifetime)</sub></td>
+    <td align="center"><strong>7,600+</strong><br><sub>Microsoft Store acquisitions (lifetime)</sub></td>
     <td align="center"><strong>28+</strong><br><sub>apps, extensions &amp; plugins</sub></td>
-    <td align="center"><strong>8.02M</strong><br><sub>requests in 30 days</sub></td>
+    <td align="center"><strong>5.01M</strong><br><sub>requests in 30 days</sub></td>
     <td align="center"><strong>3</strong><br><sub>publications</sub></td>
   </tr>
 </table>
 
-<sub>Cloudflare account, 30 days to 2026-11-27: 168.04 GB · 1.28M visits · 1.15M page views, including all zones and Pages/API projects. Only 10–20% of requests are human; the rest are bots and crawlers.</sub>
+<sub>Cloudflare account, 30 days to 2026-12-28: 165.42 GB · 858K visits · 908K page views, including all zones and Pages/API projects. Only 10–20% of requests are human; the rest are bots and crawlers.</sub>
 
 </div>
 
@@ -61,11 +61,11 @@ Structural engineering with a focus on earthquake engineering, finite element me
 <details>
 <summary align="center"><b>Show thesis, projects &amp; poster</b><br><sub>Structural design, geotechnical, and water quality work</sub></summary>
 
-- **Vertical Extension of a Civil Engineering Building** _(B.Sc. Thesis)_: Structural design of a 7-story composite steel extension over an existing 3-story RCC building without disturbing the original structure, designed per BNBC 2020 (LRFD) and analyzed in ETABS 2018, with connections verified in IDEA StatiCa. [Read More](https://sayed.blog/vertical-extension-of-civil-engineering-building) · [Report](https://public.sayed.page/webdav/articles/final_project_report.pdf)
-- **Structural Design & Analysis of a G+4 Residential Building, PinkCity, Raozan**: Complete structural design and analysis following BNBC 2020 codes. [Read More](https://sayed.blog/structural-design-and-analysis-of-a-residential-building-at-pinkcity-raozan-chittagong-bangladesh) · [Report](https://public.sayed.page/webdav/articles/A2_G2.pdf)
-- **Engineering Classification of Soil, Sughandha R/A, Chittagong**: Geotechnical investigation and soil classification per ASTM D2487-11, involving fieldwork, lab testing, and data analysis. [Read More](https://sayed.blog/engineering-classification-of-soil-goribullah-shah-housing-society) · [Report](https://public.sayed.page/webdav/articles/CE-332%20Project.pdf)
-- **Water Quality Test, Karnafuli River near Shah Amanat Bridge**: Surface water quality assessment on eleven physicochemical parameters against ECR 1997 and WHO guidelines. [Read More](https://sayed.blog/water-quality-test-of-a-specified-location-in-chittagong-karnafuli-river-near-shah-amanat-bridge) · [Report](https://public.sayed.page/webdav/articles/Water_Quality_Test_Report.pdf)
-- **Risk Assessment of Rooppur Nuclear Power Plant & Future of the Padma River**: Poster, Research Fair, CUET 2023. [View Poster](https://public.sayed.page/webdav/posters/Poster%20ID_022.pdf) · [Read More](https://sayed.blog/comprehensive-risk-assessment-of-rooppur-nuclear-power-plant-water-security-and-environmental-impact-analysis-on-the-padma-river)
+- **Vertical Extension of a Civil Engineering Building** _(B.Sc. Thesis)_: Structural design of a 7-story composite steel extension over an existing 3-story RCC building without disturbing the original structure, designed per BNBC 2020 (LRFD) and analyzed in ETABS 2018, with connections verified in IDEA StatiCa. [Read More](https://sayed.blog/vertical-extension-of-civil-engineering-building) · [Report](https://publicstorage.sayed.app/webdav/articles/final_project_report.pdf)
+- **Structural Design & Analysis of a G+4 Residential Building, PinkCity, Raozan**: Complete structural design and analysis following BNBC 2020 codes. [Read More](https://sayed.blog/structural-design-and-analysis-of-a-residential-building-at-pinkcity-raozan-chittagong-bangladesh) · [Report](https://publicstorage.sayed.app/webdav/articles/A2_G2.pdf)
+- **Engineering Classification of Soil, Sughandha R/A, Chittagong**: Geotechnical investigation and soil classification per ASTM D2487-11, involving fieldwork, lab testing, and data analysis. [Read More](https://sayed.blog/engineering-classification-of-soil-goribullah-shah-housing-society) · [Report](https://publicstorage.sayed.app/webdav/articles/CE-332%20Project.pdf)
+- **Water Quality Test, Karnafuli River near Shah Amanat Bridge**: Surface water quality assessment on eleven physicochemical parameters against ECR 1997 and WHO guidelines. [Read More](https://sayed.blog/water-quality-test-of-a-specified-location-in-chittagong-karnafuli-river-near-shah-amanat-bridge) · [Report](https://publicstorage.sayed.app/webdav/articles/Water_Quality_Test_Report.pdf)
+- **Risk Assessment of Rooppur Nuclear Power Plant & Future of the Padma River**: Poster, Research Fair, CUET 2023. [View Poster](https://publicstorage.sayed.app/webdav/posters/Poster%20ID_022.pdf) · [Read More](https://sayed.blog/comprehensive-risk-assessment-of-rooppur-nuclear-power-plant-water-security-and-environmental-impact-analysis-on-the-padma-river)
 
 </details>
 
@@ -183,7 +183,7 @@ A few projects that show the range: research infrastructure, public tools, and s
 ### Windows applications
 
 <details>
-<summary align="center"><b>Show all 12 apps</b><br><sub>6,900+ lifetime Microsoft Store acquisitions</sub></summary>
+<summary align="center"><b>Show all 12 apps</b><br><sub>7,600+ lifetime Microsoft Store acquisitions</sub></summary>
 
 <table align="center">
 <thead>
@@ -231,8 +231,8 @@ A few projects that show the range: research infrastructure, public tools, and s
 </tr>
 <tr>
 <td><strong>Hadith Bangla</strong></td>
-<td>Offline Bangla hadith reader with Arabic text, translations, and bookmarks.</td>
-<td align="center"><a href="https://apps.microsoft.com/detail/9p7l7bvszjq3?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a></td>
+<td>Offline reader for 37,735 hadiths from eight books in Bangla, Arabic, and English, on Windows, Android, macOS, and Linux.</td>
+<td align="center"><a href="https://apps.microsoft.com/detail/9p7l7bvszjq3?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a><br><a href="https://github.com/abusayed0206/hadith/releases/latest">Android, Linux &amp; macOS</a> · <a href="https://hadith.sayed.app/">Website</a></td>
 </tr>
 <tr>
 <td><strong>Shobdo Jaal</strong></td>
@@ -241,7 +241,7 @@ A few projects that show the range: research infrastructure, public tools, and s
 </tr>
 <tr>
 <td><strong>Wallboxd</strong></td>
-<td>Turns your Letterboxd diary into a poster-wall wallpaper and lock screen.</td>
+<td>Turns your Letterboxd or Trakt history into a poster-wall wallpaper and lock screen.</td>
 <td align="center"><a href="https://apps.microsoft.com/detail/9n8jqgg8r5mq?hl=en-US&amp;gl=BD"><img alt="Get it from Microsoft" height="28" src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png"/></a></td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@ A few projects that show the range: research infrastructure, public tools, and s
 <tr>
 <td><strong>PosterBoi</strong></td>
 <td>Turn your Letterboxd diary into a downloadable poster wall.</td>
-<td align="center"><a href="https://lb.sayed.app/">Visit Web App</a></td>
+<td align="center"><a href="https://lb.sayed.app/">Visit Web App</a> · <a href="https://apps.microsoft.com/detail/9MTV7MQJWP37">Microsoft Store</a></td>
 </tr>
 <tr>
 <td><strong>RDAP Lookup</strong></td>
@@ -361,7 +361,7 @@ A few projects that show the range: research infrastructure, public tools, and s
 ### Other projects
 
 <details>
-<summary align="center"><b>Show all 7 projects</b><br><sub>Data, Rust, MCP, and Android</sub></summary>
+<summary align="center"><b>Show all 10 projects</b><br><sub>Data, Rust, MCP, Android, and hardware</sub></summary>
 
 <table align="center">
 <thead>
@@ -407,6 +407,21 @@ A few projects that show the range: research infrastructure, public tools, and s
 <td>Live network speed beside the Android status-bar clock, drawn in the clock's own font.</td>
 <td align="center"><a href="https://github.com/abusayed0206/BytePeek">View Repository</a></td>
 </tr>
+<tr>
+<td><strong>RetroPhone</strong></td>
+<td>Daily inventory of Nokia phones that open-source emulators can run, with a Windows launcher. Contains no firmware.</td>
+<td align="center"><a href="https://github.com/abusayed0206/RetroPhone">View Repository</a></td>
+</tr>
+<tr>
+<td><strong>PlayCube <em>(prototype)</em></strong></td>
+<td>Open-source five-key media controller for PCs, with Rust firmware and a 3D-printable case. Not yet tested on real hardware.</td>
+<td align="center"><a href="https://github.com/abusayed0206/playcube">View Repository</a> · <a href="https://playcube.sayed.app">Website</a></td>
+</tr>
+<tr>
+<td><strong>Super Calculator ESP <em>(prototype)</em></strong></td>
+<td>Rust firmware for a touchscreen handheld with 19 emulated calculators. Has only run in an emulator so far. Contains no ROMs.</td>
+<td align="center"><a href="https://github.com/abusayed0206/super-calculator-esp">View Repository</a> · <a href="https://super-calculator.sayed.app/#handheld">Website</a></td>
+</tr>
 </tbody>
 </table>
 
@@ -442,7 +457,7 @@ A few notes from people using the apps.
 
 ---
 
-_Last Updated: December 25, 2026_
+_Last Updated: December 29, 2026_
 
 আমার সোনার বাংলা, আমি তোমায় ভালোবাসি।
 
